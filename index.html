@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Rakesh Karikatti | Professional Portfolio</title>
+
+<style>
+:root {
+    --primary: #2563eb;
+    --dark: #0f172a;
+    --light: #f8fafc;
+    --gray: #94a3b8;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: var(--dark);
+    color: var(--light);
+}
+
+/* ---------- NAVBAR ---------- */
+nav {
+    position: sticky;
+    top: 0;
+    background: rgba(15,23,42,0.95);
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    padding: 15px;
+    z-index: 1000;
+}
+
+nav a {
+    color: var(--gray);
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+nav a.active,
+nav a:hover {
+    color: var(--primary);
+}
+
+/* ---------- HERO ---------- */
+header {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background: linear-gradient(135deg, #020617, #0f172a);
+    padding: 20px;
+}
+
+header h1 {
+    font-size: 48px;
+    color: white;
+}
+
+header span {
+    color: var(--primary);
+}
+
+header p {
+    margin: 15px 0;
+    color: var(--gray);
+    font-size: 18px;
+}
+
+header button {
+    margin-top: 20px;
+    padding: 12px 25px;
+    border: none;
+    background: var(--primary);
+    color: white;
+    font-size: 16px;
+    border-radius: 25px;
+    cursor: pointer;
+}
+
+/* ---------- SECTIONS ---------- */
+section {
+    padding: 80px 20px;
+    max-width: 1000px;
+    margin: auto;
+    opacity: 0;
+    transform: translateY(40px);
+    transition: 0.8s;
+}
+
+section.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+h2 {
+    font-size: 32px;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+.card {
+    background: #020617;
+    padding: 25px;
+    border-radius: 15px;
+    margin-top: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+    transition: 0.4s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(37,99,235,0.3);
+}
+
+ul {
+    margin-top: 10px;
+    line-height: 1.8;
+    color: var(--gray);
+}
+
+/* ---------- SKILLS ---------- */
+.skills span {
+    display: inline-block;
+    background: #020617;
+    padding: 10px 18px;
+    border-radius: 20px;
+    margin: 8px;
+    color: var(--primary);
+    font-weight: 600;
+}
+
+/* ---------- FOOTER ---------- */
+footer {
+    text-align: center;
+    padding: 30px;
+    background: #020617;
+    color: var(--gray);
+}
+
+/* ---------- RESPONSIVE ---------- */
+@media(max-width: 600px) {
+    header h1 { font-size: 32px; }
+    h2 { font-size: 26px; }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+    <a href="#home" class="active">Home</a>
+    <a href="#objective">Objective</a>
+    <a href="#projects">Projects</a>
+    <a href="#skills">Skills</a>
+    <a href="#education">Education</a>
+</nav>
+
+<!-- HERO -->
+<header id="home">
+    <div>
+        <h1>Hi, I'm <span>Rakesh Karikatti</span></h1>
+        <p>BCA Student | Computer Science Enthusiast</p>
+        <p>Belagavi, Karnataka • 7676314008 • rakesh04karikatti@gmail.com</p>
+        <button onclick="resume()">Download Resume</button>
+    </div>
+</header>
+
+<!-- OBJECTIVE -->
+<section id="objective">
+    <h2>Career Objective</h2>
+    <div class="card">
+        Energetic and motivated computer science enthusiast with a strong technical background
+        and a passion for innovation. Effective collaborator within dynamic teams, committed to
+        continuous learning and growth in the ever-evolving technology landscape.
+    </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+    <h2>Highlighted Project</h2>
+    <div class="card">
+        <h3>Info Image – Object Detection & Image Caption Generator</h3>
+        <p><strong>Jan 2025 – May 2025</strong></p>
+        <ul>
+            <li>Interactive system using image input devices</li>
+            <li>Object detection with CNN & OpenCV</li>
+            <li>Improves understanding of visual content</li>
+        </ul>
+        <p><strong>Tech:</strong> Python, OpenCV, Eel, NumPy, CNN</p>
+    </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+    <h2>Technical Skills</h2>
+    <div class="skills">
+        <span>Python (Basic)</span>
+        <span>MySQL</span>
+        <span>DBMS</span>
+        <span>Operating Systems</span>
+        <span>Data Structures</span>
+    </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education">
+    <h2>Education</h2>
+
+    <div class="card">
+        <strong>BCA – Bharatesh College of Computer Applications</strong><br>
+        2022 – 2025 | GPA: 6.08 / 10
+    </div>
+
+    <div class="card">
+        <strong>PUC (XII) – Science</strong><br>
+        JSS RS Hukkerikar PU College | 2022 | 59%
+    </div>
+
+    <div class="card">
+        <strong>SSLC (X)</strong><br>
+        Shree Kumareshwar High School | 2020 | 91%
+    </div>
+</section>
+
+<footer>
+    © <span id="year"></span> Rakesh Karikatti | Professional Portfolio
+</footer>
+
+<script>
+/* Auto year */
+document.getElementById("year").innerText = new Date().getFullYear();
+
+/* Resume */
+function resume() {
+    alert("Resume PDF can be linked here.");
+}
+
+/* Section reveal on scroll */
+const sections = document.querySelectorAll("section");
+
+window.addEventListener("scroll", () => {
+    sections.forEach(sec => {
+        const top = sec.getBoundingClientRect().top;
+        if (top < window.innerHeight - 100) {
+            sec.classList.add("show");
+        }
+    });
+});
+
+/* Active nav link */
+const navLinks = document.querySelectorAll("nav a");
+
+window.addEventListener("scroll", () => {
+    let current = "";
+    sections.forEach(section => {
+        if (pageYOffset >= section.offsetTop - 200) {
+            current = section.getAttribute("id");
+        }
+    });
+
+    navLinks.forEach(a => {
+        a.classList.remove("active");
+        if (a.getAttribute("href") === "#" + current) {
+            a.classList.add("active");
+        }
+    });
+});
+</script>
+
+</body>
+</html>
+
